@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+  <meta name="description" content="Meet the team behind Wallace Wambugu's portfolio, showcasing expertise in web development, IT, and more.">
+  <meta name="keywords" content="Wallace Wambugu, Team, Portfolio, Web Development, IT Specialist">
+  <meta name="author" content="Wallace Wambugu">
+  <title>Team | Portfolio</title>
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <nav role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Wallace Wambugu Portfolio Logo" />
+      <span>WW Portfolio</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-header reveal">
+    <h1>Meet The Team</h1>
+    <p class="header-subtitle">Expertise in web development, design, and IT solutions</p>
+  </section>
+
+  <section class="team-section reveal">
+    <div class="team-container">
+      <div class="team-member-card">
+        <div class="member-avatar">
+          <div class="avatar-placeholder">👨‍💼</div>
+        </div>
+        <div class="member-info">
+          <h3>Wallace Wambugu</h3>
+          <p class="role">Front-End Developer & Lead</p>
+          <p class="bio">Passionate about creating beautiful, responsive websites that deliver exceptional user experiences. With expertise in HTML5, CSS3, and JavaScript, Wallace specializes in building modern web solutions that combine aesthetics with functionality.</p>
+          <div class="expertise">
+            <h4>Expertise</h4>
+            <ul>
+              <li>Front-End Web Development</li>
+              <li>Responsive Design</li>
+              <li>JavaScript & DOM Manipulation</li>
+              <li>Web Performance Optimization</li>
+              <li>Accessibility & WCAG Compliance</li>
+              <li>Web Animation & Transitions</li>
+            </ul>
+          </div>
+          <div class="member-contact">
+            <a href="mailto:contact@wallacewambugu.com" class="contact-link">📧 Email</a>
+            <a href="https://github.com/wallacewambugu" target="_blank" class="contact-link">💻 GitHub</a>
+            <a href="https://linkedin.com/in/wallacewambugu" target="_blank" class="contact-link">🔗 LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-stats">
+      <div class="stat-item">
+        <h4>5+</h4>
+        <p>Years of Experience</p>
+      </div>
+      <div class="stat-item">
+        <h4>50+</h4>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-item">
+        <h4>100%</h4>
+        <p>Client Satisfaction</p>
+      </div>
+      <div class="stat-item">
+        <h4>40+</h4>
+        <p>Technologies Mastered</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="currentYear"></span> Wallace Wambugu | Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    // Dynamically update the footer year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

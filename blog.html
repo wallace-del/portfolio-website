@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore insightful blog posts and articles by Wallace Wambugu on topics like web development, AI, cloud computing, and more.">
+  <meta name="keywords" content="Wallace Wambugu, Blog, Articles, Web Development, AI, Cloud Computing">
+  <meta name="author" content="Wallace Wambugu">
+  <title>Blog | Portfolio</title>
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <nav role="navigation" aria-label="Main Navigation - Blog">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Wallace Wambugu Portfolio Logo" />
+      <span>WW Portfolio</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-header reveal">
+    <h1>Blog & Articles</h1>
+    <p class="header-subtitle">Insights, tutorials, and thoughts on web development and technology</p>
+  </section>
+
+  <section class="blog-section reveal">
+    <div class="blog-container">
+      <article class="blog-card">
+        <div class="blog-header">
+          <h3>Building Responsive Websites in 2026</h3>
+          <div class="blog-meta">
+            <span class="date">March 17, 2026</span>
+            <span class="category">Web Development</span>
+          </div>
+        </div>
+        <p class="blog-excerpt">Responsive web design is no longer optional—it's essential. In this comprehensive guide, we explore modern techniques for building websites that adapt seamlessly to any screen size, from mobile devices to large desktop displays.</p>
+        <div class="blog-tags">
+          <span class="tag">CSS</span>
+          <span class="tag">Responsive</span>
+          <span class="tag">Mobile-First</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-header">
+          <h3>JavaScript Best Practices for Clean Code</h3>
+          <div class="blog-meta">
+            <span class="date">March 10, 2026</span>
+            <span class="category">JavaScript</span>
+          </div>
+        </div>
+        <p class="blog-excerpt">Writing clean, maintainable JavaScript code is crucial for long-term project success. Discover the best practices that professional developers use to keep their codebases organized, efficient, and easy to collaborate on.</p>
+        <div class="blog-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Code Quality</span>
+          <span class="tag">Best Practices</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-header">
+          <h3>Accessibility: Making Websites Inclusive</h3>
+          <div class="blog-meta">
+            <span class="date">March 3, 2026</span>
+            <span class="category">Accessibility</span>
+          </div>
+        </div>
+        <p class="blog-excerpt">Web accessibility is about creating digital experiences that everyone can use, regardless of ability. Learn how to implement WCAG standards and create websites that are truly inclusive for all users.</p>
+        <div class="blog-tags">
+          <span class="tag">Accessibility</span>
+          <span class="tag">WCAG</span>
+          <span class="tag">Inclusive Design</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-header">
+          <h3>The Power of CSS Grid and Flexbox</h3>
+          <div class="blog-meta">
+            <span class="date">February 25, 2026</span>
+            <span class="category">CSS</span>
+          </div>
+        </div>
+        <p class="blog-excerpt">Modern CSS layout techniques have revolutionized how we build websites. In this deep dive, we explore the differences between Grid and Flexbox, when to use each, and how to combine them for optimal results.</p>
+        <div class="blog-tags">
+          <span class="tag">CSS</span>
+          <span class="tag">Grid</span>
+          <span class="tag">Flexbox</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-header">
+          <h3>Web Performance: Optimizing Load Times</h3>
+          <div class="blog-meta">
+            <span class="date">February 18, 2026</span>
+            <span class="category">Performance</span>
+          </div>
+        </div>
+        <p class="blog-excerpt">Slow websites drive users away. Learn proven techniques to optimize your website's performance, reduce load times, and improve user experience. Every millisecond counts in web performance.</p>
+        <div class="blog-tags">
+          <span class="tag">Performance</span>
+          <span class="tag">Optimization</span>
+          <span class="tag">UX</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-header">
+          <h3>Forms That Delight: Best Practices in Form Design</h3>
+          <div class="blog-meta">
+            <span class="date">February 10, 2026</span>
+            <span class="category">UX Design</span>
+          </div>
+        </div>
+        <p class="blog-excerpt">Forms are a critical part of user interaction. Explore form design best practices that improve conversion rates, reduce errors, and create a delightful user experience from start to finish.</p>
+        <div class="blog-tags">
+          <span class="tag">Forms</span>
+          <span class="tag">UX</span>
+          <span class="tag">Design</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="currentYear"></span> Wallace Wambugu | Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    // Dynamically update the footer year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

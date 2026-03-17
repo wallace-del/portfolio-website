@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the portfolio gallery and visual showcase of Wallace Wambugu's web development projects and creative work.">
+  <meta name="keywords" content="Wallace Wambugu, Gallery, Portfolio, Web Development, Projects">
+  <meta name="author" content="Wallace Wambugu">
+  <title>Gallery | Wallace Wambugu</title>
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <nav role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Wallace Wambugu Portfolio Logo" />
+      <span>WW Portfolio</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-header reveal">
+    <h1>Project Gallery</h1>
+    <p class="header-subtitle">Visual showcase of my best work and creative projects</p>
+  </section>
+
+  <section class="gallery-section reveal">
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="design">Design</button>
+      <button class="filter-btn" data-filter="interactive">Interactive</button>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item" data-category="web">
+        <div class="gallery-image">
+          <div class="image-placeholder">📱</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Portfolio Website</h3>
+          <p>Modern responsive portfolio with animations and form validation</p>
+          <span class="category-tag">Web Development</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="design">
+        <div class="gallery-image">
+          <div class="image-placeholder">🎨</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Landing Page Design</h3>
+          <p>Creative landing page with stunning visuals and CTA optimization</p>
+          <span class="category-tag">Design</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="interactive">
+        <div class="gallery-image">
+          <div class="image-placeholder">⚡</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Interactive Dashboard</h3>
+          <p>Dynamic JavaScript application with real-time data updates</p>
+          <span class="category-tag">Interactive</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="web">
+        <div class="gallery-image">
+          <div class="image-placeholder">🛒</div>
+        </div>
+        <div class="gallery-info">
+          <h3>E-Commerce Store</h3>
+          <p>Fully responsive online store with product showcase</p>
+          <span class="category-tag">Web Development</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="design">
+        <div class="gallery-image">
+          <div class="image-placeholder">✍️</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Blog Platform</h3>
+          <p>Clean, readable blog design with content organization</p>
+          <span class="category-tag">Design</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="interactive">
+        <div class="gallery-image">
+          <div class="image-placeholder">🎯</div>
+        </div>
+        <div class="gallery-info">
+          <h3>Task Manager App</h3>
+          <p>Functional web app with drag-and-drop and local storage</p>
+          <span class="category-tag">Interactive</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-cta reveal">
+    <h2>Want to See More?</h2>
+    <p>Check out my detailed project showcase with full descriptions and technical breakdown</p>
+    <a href="projects.html" class="primary-btn">View Detailed Projects</a>
+  </section>
+
+  <footer>
+    <p>© <span id="currentYear"></span> Wallace Wambugu | Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filterValue = btn.getAttribute('data-filter');
+        galleryItems.forEach(item => {
+          if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

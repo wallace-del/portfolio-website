@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+  <meta name="description" content="Find answers to frequently asked questions about Wallace Wambugu's portfolio, services, and expertise.">
+  <meta name="keywords" content="Wallace Wambugu, FAQ, Portfolio, Web Development, IT Services">
+  <meta name="author" content="Wallace Wambugu">
+  <title>FAQ | Portfolio</title>
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <nav role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Wallace Wambugu Portfolio Logo" />
+      <span>WW Portfolio</span>
+    </a>
+    <ul class=\"nav-links\">
+      <li><a href=\"index.html\">Home</a></li>
+      <li><a href=\"faq.html\">FAQ</a></li>
+      <li><a href=\"contact.html\">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class=\"page-header reveal\">
+    <h1>Frequently Asked Questions</h1>
+    <p class=\"header-subtitle\">Answers to common questions about my services and expertise</p>
+  </section>
+
+  <section class=\"faq-section reveal\">
+    <div class=\"faq-container\">
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>Do you offer freelance web development services?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>Yes, I offer comprehensive freelance web development services! I specialize in building modern, responsive websites using HTML5, CSS3, and JavaScript. Whether you need a new website, website improvements, or troubleshooting, I'm available for projects of all sizes.</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>What technologies and frameworks do you work with?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>I primarily work with vanilla HTML5, CSS3, and JavaScript to create lightweight, performant websites without unnecessary framework overhead. I'm also familiar with modern web APIs, Canvas, DOM manipulation, and responsive design principles. I focus on clean, maintainable code and accessibility compliance (WCAG).</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>How long does a typical website project take?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>Project timelines vary based on complexity and scope. A simple landing page might take 1-2 weeks, while a multi-page responsive website could take 3-4 weeks. Custom applications and complex interactive features may require additional time. I'll provide a detailed timeline estimate after discussing your requirements.</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>Do you provide ongoing support and maintenance?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>Absolutely! I offer ongoing support and maintenance packages to keep your website up-to-date, secure, and performing optimally. This includes bug fixes, updates, content changes, and performance monitoring. Contact me to discuss a maintenance plan that fits your needs.</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>What is your process for starting a new project?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>My process includes: 1) Initial consultation to understand your goals and requirements, 2) Project planning and timeline estimation, 3) Design and development phases with regular updates, 4) Testing and quality assurance, 5) Deployment and launch, 6) Post-launch support. I keep you informed every step of the way.</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>How do you ensure websites are mobile-friendly?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>I use a mobile-first design approach, ensuring your website looks and functions perfectly on smartphones, tablets, and desktop devices. I test across multiple devices and screen sizes, implement responsive CSS techniques, and optimize touch interactions. Your site will provide an excellent experience for all users.</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>Can you help with troubleshooting and debugging existing websites?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>Yes! I offer debugging and troubleshooting services to identify and fix issues in existing websites. Whether you're experiencing performance problems, browser compatibility issues, form validation errors, or other bugs, I'll diagnose the problem and provide reliable solutions.</p>
+        </div>
+      </div>
+
+      <div class=\"faq-item\">
+        <button class=\"faq-question\" aria-expanded=\"false\">
+          <span>What makes your websites different from others?</span>
+          <span class=\"faq-icon\">+</span>
+        </button>
+        <div class=\"faq-answer\" hidden>
+          <p>My websites stand out because of: attention to user experience and detail, accessibility compliance (WCAG), clean and maintainable code, responsive design that works everywhere, smooth animations and interactions, professional error handling, and no unnecessary dependencies. I focus on delivering quality solutions that exceed expectations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class=\"faq-contact reveal\">
+    <h2>Can't Find Your Answer?</h2>
+    <p>If you have additional questions not covered here, feel free to reach out. I'm always happy to discuss your project and answer any concerns you may have.</p>
+    <a href=\"contact.html\" class=\"primary-btn\">Get In Touch</a>
+  </section>
+
+  <footer>
+    <p>© <span id="currentYear"></span> Wallace Wambugu | Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    // Dynamically update the footer year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
