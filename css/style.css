@@ -410,6 +410,37 @@ h2 {
   display: inline-block;
 }
 
+.engineering-snapshot {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) 1.6fr;
+  gap: 50px;
+  align-items: start;
+  background: #0d2b21;
+  border-top: 1px solid rgba(0, 255, 156, 0.18);
+  border-bottom: 1px solid rgba(0, 255, 156, 0.18);
+}
+
+.snapshot-intro { max-width: 360px; }
+.eyebrow {
+  margin-bottom: 10px;
+  color: #00ff9c;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.snapshot-intro h2 { text-align: left; margin-bottom: 14px; }
+.snapshot-intro > p:last-child,
+.snapshot-grid p { color: #b8d7d0; }
+.snapshot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.snapshot-grid article { padding: 22px; border-left: 2px solid #00ff9c; background: rgba(255, 255, 255, 0.035); }
+.snapshot-number { color: #00ff9c; font: 700 0.8rem monospace; }
+.snapshot-grid h3 { margin: 28px 0 10px; color: #fff; }
+.snapshot-grid p { font-size: 0.92rem; line-height: 1.65; }
+.blog-note { text-align: center; background: rgba(0, 255, 156, 0.04); }
+.blog-note h2 { margin-bottom: 12px; }
+.blog-note p:last-child { max-width: 620px; margin: 0 auto; color: #b8d7d0; }
+
 /* ============================================================================
    RESPONSIVE ADJUSTMENTS
    ============================================================================ */
@@ -490,6 +521,11 @@ h2 {
   h2 {
     font-size: 1.8rem;
   }
+
+  .engineering-snapshot { grid-template-columns: 1fr; gap: 30px; }
+  .snapshot-intro { max-width: none; }
+  .snapshot-intro h2 { text-align: center; }
+  .snapshot-grid { grid-template-columns: 1fr; }
 }
 
 /* ============================================================================
